@@ -5,7 +5,7 @@ This api returns calendar in ICS/iCal format for requested month and year. Calen
 "/calendar/[year]/[month]" - returns ICS/iCal format calendar for requested month containing events form http://www.weeia.p.lodz.pl/ calendar,<br/>
 "/calendar/current" - returns ICS/ICal format calendar for current month containing events from http://www.weeia.p.lodz.pl/ calendar.
 ## Example of use:
-Typing: /calendar/2020/10 will return ICS/iCal format calendar for October 2020, which looks:
+Typing: /calendar/2020/10 will return ICS/iCal format calendar for October 2020, like this:
 
 BEGIN:VCALENDAR<br/>
 VERSION:2.0<br/>
