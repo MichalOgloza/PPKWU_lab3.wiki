@@ -40,5 +40,6 @@ UID:39793965-bb10-4e59-8988-b95f905a812a@3979.org<br/>
 END:VEVENT<br/>
 END:VCALENDAR<br/>
 
+You will achieve similar result by typing /calendar/current, but it will represent current month calendar and it's events
 ## Use case:
 This api lets you easily import the WEEIA calendar events to every app supporting ICS/iCal format.
